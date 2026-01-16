@@ -64,8 +64,8 @@ for linha in tabela.index:#para cada linha da minha tabela do arquivo .csv
     pyautogui.press("tab")
     obs = tabela.loc[linha, "obs"]
 
-    if obs != "nan":
-        pyautogui.write(obs)
+    if pandas.notna(obs):
+        pyautogui.write(str(obs))
 
     pyautogui.press("tab")
     pyautogui.press("enter")
